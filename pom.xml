@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.3.5</version> <!-- ✅ real version -->
+        <version>3.3.5</version>
         <relativePath/>
     </parent>
 
@@ -21,17 +21,15 @@
     </properties>
 
     <dependencies>
-        <!-- pick ONE of these usually, but you can keep both if you know what you're doing -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-webflux</artifactId>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId> <!-- webmvc starter -->
+            <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
-        <!-- tests -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>

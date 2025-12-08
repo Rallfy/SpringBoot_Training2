@@ -6,6 +6,7 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.ResponseBody;
 
 @Controller
 public class LoginController {
@@ -16,12 +17,17 @@ public class LoginController {
         this.loginProcessor = loginProcessor;
     }
 
+    // TEMP TEST ENDPOINT
+//    @GetMapping("/ping-login")
+//    @ResponseBody
+//    public String ping() {
+//        return "PING from LoginController";
+//    }
 
     @GetMapping("/")
     public String loginGet() {
-        return "login.html";
+        return "login";
     }
-
 
     @PostMapping("/")
     public String loginPost(

@@ -1,13 +1,11 @@
-package com.example.sqch7ex1;
+package com.example.chapter12;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SqCh7Ex1Application {
-
+public class Ch12PurchasesApplication {
     public static void main(String[] args) {
-        SpringApplication.run(SqCh7Ex1Application.class, args);
+        SpringApplication.run(com.example.chapter12.Ch12PurchasesApplication.class, args);
     }
-
 }

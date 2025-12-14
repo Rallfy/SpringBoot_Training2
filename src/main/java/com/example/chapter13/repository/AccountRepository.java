@@ -31,4 +31,8 @@ public class AccountRepository {
         String sql = "SELECT * FROM account";
         return jdbcTemplate.query(sql, new AccountRowMapper());
     }
+
+    public Object findById(long id) {
+        return null;
+    }
 }
